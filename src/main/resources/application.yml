@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: ai-code-helper
+  profiles:
+    active: local
+
+#??????
+langchain4j:
+  community:
+    dashscope:
+      chat-model:
+        model-name: qwen-max
+        api-key: sk-958ee6cb158a4c25899335bbbc05e45c
